@@ -1,3 +1,54 @@
+# App de Notas – React + Vite
+
+Aplicación web para crear, visualizar y eliminar notas, desarrollada con React y Vite, empleando el patrón contenedor y `useContext` para la gestión global del estado.
+
+## Características
+
+- Añade, visualiza y elimina notas de manera sencilla.
+- Estado global de notas usando React Context.
+- Interfaz moderna y responsiva con CSS modular.
+- Despliegue automático en GitHub Pages.
+
+## Estructura del proyecto
+
+```
+src/
+	App.jsx
+	Formulario.jsx
+	ListaTarjetas.jsx
+	context/
+		ContextoNotas.jsx
+	assets/
+	App.css
+	Formulario.css
+	index.css
+	main.jsx
+```
+
+## Instalación y uso local
+
+```sh
+npm install
+npm run dev
+```
+
+## Despliegue en GitHub Pages
+
+1. Configura el campo `base` en `vite.config.js` con el nombre del repositorio.
+2. Instala `gh-pages`:
+	 ```sh
+	 npm install --save-dev gh-pages
+	 ```
+3. Agrega el script `"deploy": "gh-pages -d dist"` en `package.json`.
+4. Ejecuta:
+	 ```sh
+	 npm run build
+	 npm run deploy
+	 ```
+
+## Demo
+
+[Ver app en línea](https://sony2025.github.io/reto-patrones-react-notas/)
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
