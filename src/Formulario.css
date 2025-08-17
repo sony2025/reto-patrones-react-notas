@@ -1,0 +1,57 @@
+.input-titulo::placeholder {
+  color: #000 !important;
+  opacity: 1;
+  font-size: 2.6rem;
+  font-weight: normal;
+}
+@import "./index.css";
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+
+    .input-titulo {
+      border: none;
+      background: #fff;
+      color: #000;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+      width: 90%;
+      margin-bottom: 1rem;
+      font-size: 2.6rem;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      font-weight: 600;
+    }
+
+    .input-contenido {
+      border: 1.5px solid #000;
+      background: #fff;
+      color: #000;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      width: 90%;
+      margin-bottom: 1rem;
+      font-size: 2.3rem;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+label {
+    text-align: center;
+}
+label,
+botton {
+        margin-top: 15px;
+
+
+}

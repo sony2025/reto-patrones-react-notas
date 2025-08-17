@@ -1,0 +1,108 @@
+.tarjeta-nota h3 {
+  font-size: 5rem;
+  font-family: serif;
+  text-transform: capitalize;
+  color: #000;
+  font-weight: bold;
+  margin: 0;
+}
+.descripcion-nota {
+  color: #000;
+  margin: 0.5rem 0 0 0;
+  word-break: break-word;
+  white-space: pre-line;
+  width: 100%;
+  box-sizing: border-box;
+}
+.contenido-tarjeta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  flex: 1;
+  gap: 1.2rem;
+}
+.contenedor-principal {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+
+.titulo-app {
+  font-size: 5rem;
+  margin-bottom: 1.2rem;
+  font-family: serif;
+  text-transform: capitalize;
+  color: #000;
+}
+
+.contenedor-form {
+  margin-bottom: 2rem;
+}
+
+.contenedor-tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tarjeta-nota {
+  background: #fff;
+  color: #111;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  margin: 1.2rem 1rem;
+  padding: 2.2rem 0.6rem;
+  min-width: 320px;
+  max-width: 600px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  font-size: 2.3rem;
+}
+
+.btn-verde {
+  background-color: #22c55e;
+  color: #fff;
+  border: none;
+  transition: background 0.2s;
+}
+.btn-verde:hover {
+  background-color: #16a34a;
+}
+
+.btn-rojo {
+  background-color: #ef4444;
+  color: #fff;
+  border: none;
+  margin-top: 2.2rem;
+  margin-bottom: 0;
+  align-self: center;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  transition: background 0.2s;
+  width: 90%;
+  min-width: 160px;
+  max-width: 340px;
+  padding-left: 2.5rem;
+  padding-right: 2.5rem;
+  padding-top: 0.15em;
+  padding-bottom: 0.15em;
+  height: 2.2rem;
+  line-height: 1.2rem;
+}
+.btn-rojo:hover {
+  background-color: #b91c1c;
+}
